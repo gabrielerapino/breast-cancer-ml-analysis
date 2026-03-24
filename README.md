@@ -1,6 +1,6 @@
 # Breast Cancer Wisconsin Diagnostic — ML Analysis
 
-**Author:** Gabriele Rapino
+**Author:** Gabriele Rapino & Claude Code
 **GitHub:** [gabrielerapino](https://github.com/gabrielerapino)
 
 ---
