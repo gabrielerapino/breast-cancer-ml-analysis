@@ -1,9 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "Bash(python:*)",
-      "Bash(jupyter nbconvert:*)",
-      "Bash(python3:*)"
-    ]
-  }
-}
